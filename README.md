@@ -1,14 +1,6 @@
-DCIT 26 - Compilation
-
-Course: Application Development and Emerging Technologies
-
-Student Name: Arvie Labega Sabado
-
-Section: BSCS 3 - 4
-
-Laboratory Exercises
-
-This repository contains my compilation of laboratory exercises for DCIT 26.
+#dcit26-Compilation
+A compilation of React Native examples for the course DCIT26 - Application Development and 
+Emerging Technologies
 
 ## Snacks
 * https://snack.expo.dev/@arentbje/sabado_lab1
